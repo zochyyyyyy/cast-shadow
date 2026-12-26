@@ -1,0 +1,8 @@
+Cast Shadow: film/cast-shadow.mp4 (78 seconds, 1920 x 1080)
+The piece itself: https://zochyyyyyy.github.io/cast-shadow/
+
+3D shapes: TRELLIS.2 (Microsoft, MIT licence), changed by a program. Built with DINOv3.
+Pictures behind them: Z-Image-Turbo (Tongyi-MAI, Apache 2.0).
+Code, texts, sounds and film: Claude (Anthropic), an AI coding agent.
+
+The headset in the film is a simulated one.
